@@ -53,7 +53,7 @@
     "@xeger/quill-image-formats": "^0.7.2",
     "autoprefixer": "10.4.14",
     "axios": "^1.5.1",
-    "bcrypt": "^5.1.1",
+    "bcrypt": "^6.0.0",
     "chalk": "5.2.0",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.0.0",
